@@ -1,0 +1,49 @@
+/* MODE: vibrant / cultural — dance, arts, food, community, celebration.
+   Layered OVER base.css. Warm, colorful, expressive, image-forward, celebratory. */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap');
+
+h1,h2,h3{font-family:"Fraunces",var(--font-h);letter-spacing:-.01em;font-weight:600}
+body{background:#FFFCF6}
+
+/* rich, warm hero */
+.hero{background:linear-gradient(150deg,var(--navy) 0%,var(--blue) 58%,var(--blue-dk) 100%)}
+.hero::before{background:radial-gradient(60% 60% at 15% 20%,rgba(246,166,35,.35),transparent 70%)}
+.hero h1 .hl{color:var(--gold)}
+.hero p{color:#EAF6F4}
+.eyebrow{color:var(--gold)}
+
+.trust{background:linear-gradient(90deg,rgba(18,161,154,.1),rgba(246,166,35,.14));border-color:#F3E4C4}
+.trust .num{color:var(--blue)}
+
+.sec-head h2,h2{color:var(--navy)}
+.svc{border-radius:22px}
+.svc .ico{background:linear-gradient(135deg,rgba(18,161,154,.18),rgba(246,166,35,.22));color:var(--blue)}
+.svc.feature{background:linear-gradient(140deg,var(--gold),var(--blue))}
+.svc.feature .ico{background:rgba(255,255,255,.22)}
+
+/* rich cultural sections */
+.why{background:linear-gradient(140deg,var(--navy),var(--blue))}
+.why .eyebrow{color:var(--gold)}
+.why h2{color:#fff}
+.why-list h4{color:#fff}.why-list p{color:#DBF1EE}
+.why-list .ck{background:rgba(246,166,35,.25);color:var(--gold)}
+.why-card{background:rgba(255,255,255,.08)}
+
+.work{background:#FFF6E9}
+.shot{border-radius:20px}
+
+.areas{background:#FFFCF6}
+.area-tags span{background:#FFF1DA;border-color:#F3D9A8;color:var(--navy)}
+
+.reviews{background:linear-gradient(140deg,var(--navy),#12615C)}
+.reviews .stars,.rc .stars{color:var(--gold)}
+
+.cta-band{background:linear-gradient(135deg,var(--gold),var(--blue))}
+.contact-sec{background:linear-gradient(135deg,var(--navy),var(--blue))}
+.contact-info h2{color:#fff}
+.estimate-form{border-radius:26px}
+
+.btn-primary{background:var(--gold);color:#3b2a05;box-shadow:0 10px 24px -8px rgba(246,166,35,.55)}
+.btn-primary:hover{background:#e5940f}
+.float-badge .stars{color:var(--gold)}
+.step .n{background:linear-gradient(135deg,var(--gold),var(--blue))}
